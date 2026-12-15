@@ -1,0 +1,183 @@
+Play Store|playst
+Dosyalar|file
+Gemini|sparkle
+Facebook|friends
+Google|gring
+Takvim|calendar
+Shazam|shazam
+Hava Durumu|wea
+Roblox|cube
+Haritalar|pinmap
+Threads|thread
+GuitarTuna|pick
+X|megaphone
+Shizuku|key
+Hepsiburada|basket
+Lightroom|sliders3
+Steam|gamepad
+Telegram|plane
+MEGA|cloudup
+Adobe Photoshop Express|wand
+ChatGPT|blossom
+Photoshop|layers
+YT Music|playring
+GitHub|branch
+Spotify|waves3
+Adobe Acrobat|pdf
+Morphe|morph
+DeepSeek|whale
+Drive|hdd
+WPS Office|doc
+YouTube|play
+SwiftKey|keyboard
+APKPure|dlbox
+Asistan|sparkchat2
+Home|house
+Verimlilik|grid4
+Gardrops|hanger
+Dolap|wardrobe
+AliExpress|parcel
+Temu|cart
+Clashtasia|gem
+Sektir|bounce
+Ace Fishing|fish
+BanaBak|eye
+MuscledeX|dumbbell
+Riot Mobile|swords
+Blackmagic|movie
+Hüsamettin|orb
+Volume Booster|speaker
+DramaBox|clap
+ColorfulStage|headset
+Geometry Dash|dash
+Wild Rift|shield
+Plato|dice
+RAR|books
+NetShort|film
+Opera GX|boltring
+eOkul VBS|cap
+HotMiniDrama|heartplay
+İşCep|wallet
+120 FPS|bolt
+Kamera|cam
+txtpad|text
+Pydroid 3|code
+Tor Browser|onion
+ZArchiver|zip
+Canta|trash
+Amethyst|crystal
+ByeDPI|unlock
+OmeTV|videocam
+Wallpaper Engine|monitor
+Hız Göstergesi|gauge
+Widgetable|widgets
+SuperImage|enhance
+AR Çizimi|phonedraw
+Timeline Visual.|route
+Yanımda|near
+Sistem Yönetici|shield
+Ses Kaydedici|mic
+Video Oynatıcı|filmplay
+Honor Docs|docfold
+Temalar|brush
+Device Clone|transfer
+Glassify|layerssq
+True Control|toggles
+Clash of Clans|castle
+My Muse|notes
+microG|gear
+ReVanced Manager|wrench
+Decathlon|ball
+GoodNovel|openbook
+FlickReels|reel
+Spowlo|downdot
+Square|sqwave
+LauncherOS|dots9
+Uygulama Market|storefront
+BixBerry|berry
+Any Icon|addicon
+Honor Search|search
+My Honor|crown
+Yazılım güncelle|phoneup
+AI Çeviri|translate
+Müzik Oynatıcı|disc
+Hesap Makinesi|calc2
+El Feneri|torch
+SIM 1|sim
+SIM 2|sim
+Yandex Disk|cloud
+Trendyolmilla|dress
+Kaspersky|shieldcheck
+Planet Crusher|crush
+Honor AI Space|chip
+QR ve Barkod|qr
+VN|timeline
+DramaWave|waveplay
+Map Marker|flag
+Çiçeksepeti|flower
+n11|gift
+Alight Motion|motion
+Bubilet|ticket
+Sketchbook|pencil
+Skullcandy|skull
+Getcontact|contactcard
+Auto Clicker|cursor
+Tracket|rocket
+Tile|tracker
+Notisave|bell
+Facemoji|smile
+SoundCloud|cloudbars
+Galeri|gal
+Saat|clk
+Notlar|note
+Grok|grok
+Claude|chatspark
+Türk Telekom|telekom
+sahibinden|sahib
+e-Devlet|devlet
+Chrome|chrome
+CapCut|capcut
+VakıfBank|vakif
+YouTube ReV.|ytr
+InstaRex|rex
+Photoroom|proom
+Gmail|envelope
+Apple Music|amusic
+TikTok|tiktok
+Instagram|insta
+WhatsApp|wapp
+PUBG Mobile|pubg
+Snapchat|snap
+Pinterest|pin
+Phone|tel
+Telefon|tel
+Contacts|people
+Kişiler|people
+Messages|msg
+Mesajlar|msg
+Messaging|msg
+Settings|set
+Ayarlar|set
+Camera|cam
+Gallery|gal
+Photos|gal
+Fotoğraflar|gal
+Clock|clk
+Notes|note
+Calculator|calc2
+Calendar|calendar
+Files|file
+Weather|wea
+Music|notes
+Müzik|notes
+Cam Ayarları|gear
+Hesap Makinesi|calc2
+Hesap Mak|calc2
+YouTube ReVanced|ytr
+Telegram|plane
+Gmail|envelope
+Claude|chatspark
+Google Chrome|chrome
+Maps|pinmap
+Play Store|playst
+Google Play Store|playst
