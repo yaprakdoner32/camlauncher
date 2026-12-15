@@ -31,7 +31,7 @@ public class CellView extends View {
     private final float d;
     private final Paint pGlyph = new Paint(Paint.ANTI_ALIAS_FLAG | Paint.FILTER_BITMAP_FLAG);
     private final Paint pMask = new Paint(Paint.ANTI_ALIAS_FLAG);
-    private final android.text.TextPaint pText = new android.text.TextPaint(Paint.ANTI_ALIAS_FLAG);
+    private final Paint pText = new Paint(Paint.ANTI_ALIAS_FLAG);
     private final Paint pIcon = new Paint(Paint.ANTI_ALIAS_FLAG | Paint.FILTER_BITMAP_FLAG);
 
     public CellView(Context c, AppEntry e, String sample, String label) {
